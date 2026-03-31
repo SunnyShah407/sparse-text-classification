@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/sunny/Developer/ai-ml-platform/classification/text_sparse/mlruns/160604533767747400/e94251e00d1f47658ea2b8acf4caae7c/artifacts
+end_time: 1774939299081
+entry_point_name: ''
+experiment_id: '160604533767747400'
+lifecycle_stage: active
+run_id: e94251e00d1f47658ea2b8acf4caae7c
+run_name: nb_a0.05
+run_uuid: e94251e00d1f47658ea2b8acf4caae7c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1774939299057
+status: 3
+tags: []
+user_id: sunny

@@ -1,0 +1,141 @@
+ticket_id,text,category
+10082,Barcode scanner not recognized after reboot; USB-C hub suspected.,hardware
+10039,Teams screen share shows black rectangle on Windows 11; GPU driver is latest from vendor portal.,software
+10104,Keyboard repeat key on HQ-3 loaner; need replacement before client visit.,hardware
+10052,PDF viewer embedded in the browser freezes on large drawings; Chrome and Edge.,software
+10097,Keyboard repeat key on East loaner; need replacement before client visit.,hardware
+10046,Excel crashes when opening macro-enabled files from SharePoint; event ID 1000 in log.,software
+10065,Antivirus quarantined a false positive on the build agent; pipeline blocked.,software
+10061,Internal CRM web app throws 500 after submitting the quote; happens for EU region only.,software
+10002,Latency to the file share from Lab-2 is unusable after 3pm; traceroute stops at the core switch.,network
+10016,Split tunnel seems ignored; all traffic goes through VPN and video calls freeze.,network
+10011,Intermittent packet loss on wired dock; only on VLAN 40; others on same floor are fine.,network
+10010,Latency to the file share from HQ-3 is unusable after 3pm; traceroute stops at the core switch.,network
+10055,Slack desktop high CPU when switching workspaces; happens after hibernate.,software
+10092,Printer at North jams on duplex; roller kit possibly needed.,hardware
+10032,New office subnet cannot resolve internal names; need DHCP option 15 fixed.,network
+10136,New hire not in correct AD groups; missing license for Visio.,access
+10025,Intermittent packet loss on wired dock; only on VLAN 40; others on same floor are fine.,network
+10077,Dock Ethernet link flaps; tried different cable and port.,hardware
+10134,New hire not in correct AD groups; missing license for Visio.,access
+10115,SSO loop between Okta and the vendor portal; clears in private window only.,access
+10007,Guest network captive portal loops; cannot complete MFA on mobile.,network
+10019,Cannot reach the internal wiki unless I disable IPv6; DNS resolution fails for *.corp.,network
+10041,"Outlook search returns nothing after last update; online mode, cache rebuild did not help.",software
+10133,Admin rights request for developer machine; project code PROJ-8842.,access
+10086,Fan noise constant on high load; thermal paste or fan swap request.,hardware
+10038,Antivirus quarantined a false positive on the build agent; pipeline blocked.,software
+10037,"Outlook search returns nothing after last update; online mode, cache rebuild did not help.",software
+10027,Cannot reach the internal wiki unless I disable IPv6; DNS resolution fails for *.corp.,network
+10012,VPN drops every few minutes on the guest SSID in building HQ-3; need stable tunnel for SAP.,network
+10042,Power BI refresh fails with credential error for the on-prem gateway.,software
+10109,Account locked after too many RDP attempts from home IP; suspect stale session.,access
+10101,Monitor flicker at 144Hz over DisplayPort; works at 60Hz only.,hardware
+10102,Barcode scanner not recognized after reboot; USB-C hub suspected.,hardware
+10068,Internal CRM web app throws 500 after submitting the quote; happens for EU region only.,software
+10036,Slack desktop high CPU when switching workspaces; happens after hibernate.,software
+10001,Cannot reach the internal wiki unless I disable IPv6; DNS resolution fails for *.corp.,network
+10107,Account locked after too many RDP attempts from home IP; suspect stale session.,access
+10081,Spilled liquid near trackpad; need assessment and possible top case.,hardware
+10047,"Outlook search returns nothing after last update; online mode, cache rebuild did not help.",software
+10125,Account locked after too many RDP attempts from home IP; suspect stale session.,access
+10127,SSO loop between Okta and the vendor portal; clears in private window only.,access
+10029,Cannot reach the internal wiki unless I disable IPv6; DNS resolution fails for *.corp.,network
+10129,Elevated access to production logs for incident bridge tonight 18:00-22:00 UTC.,access
+10103,Printer at South jams on duplex; roller kit possibly needed.,hardware
+10048,Slack desktop high CPU when switching workspaces; happens after hibernate.,software
+10026,Cannot reach the internal wiki unless I disable IPv6; DNS resolution fails for *.corp.,network
+10004,Cannot reach the internal wiki unless I disable IPv6; DNS resolution fails for *.corp.,network
+10099,Spilled liquid near trackpad; need assessment and possible top case.,hardware
+10084,Docking station USB ports intermittently disconnect monitors; firmware already updated.,hardware
+10116,Service account for the nightly ETL job denied; Kerberos delegation question.,access
+10044,Power BI refresh fails with credential error for the on-prem gateway.,software
+10112,Need read access to the finance share; manager approved in ticket system.,access
+10014,Guest network captive portal loops; cannot complete MFA on mobile.,network
+10120,Service account for the nightly ETL job denied; Kerberos delegation question.,access
+10008,Wi-Fi keeps asking for credentials on macOS 14; certificate warning on the corporate portal.,network
+10124,Password expired; cannot enroll new MFA device because old phone was lost.,access
+10034,Guest network captive portal loops; cannot complete MFA on mobile.,network
+10074,Monitor flicker at 144Hz over DisplayPort; works at 60Hz only.,hardware
+10135,Need read access to the finance share; manager approved in ticket system.,access
+10087,Barcode scanner not recognized after reboot; USB-C hub suspected.,hardware
+10095,Dock Ethernet link flaps; tried different cable and port.,hardware
+10105,New hire not in correct AD groups; missing license for Visio.,access
+10045,"Outlook search returns nothing after last update; online mode, cache rebuild did not help.",software
+10118,Admin rights request for developer machine; project code PROJ-8842.,access
+10114,Account locked after too many RDP attempts from home IP; suspect stale session.,access
+10069,Slack desktop high CPU when switching workspaces; happens after hibernate.,software
+10030,Guest network captive portal loops; cannot complete MFA on mobile.,network
+10062,"Outlook search returns nothing after last update; online mode, cache rebuild did not help.",software
+10094,Dock Ethernet link flaps; tried different cable and port.,hardware
+10035,Power BI refresh fails with credential error for the on-prem gateway.,software
+10090,Spilled liquid near trackpad; need assessment and possible top case.,hardware
+10033,Wi-Fi keeps asking for credentials on Ubuntu 22.04; certificate warning on the corporate portal.,network
+10075,Dock Ethernet link flaps; tried different cable and port.,hardware
+10122,Elevated access to production logs for incident bridge tonight 18:00-22:00 UTC.,access
+10020,Latency to the file share from Lab-2 is unusable after 3pm; traceroute stops at the core switch.,network
+10128,New hire not in correct AD groups; missing license for Visio.,access
+10070,Dock Ethernet link flaps; tried different cable and port.,hardware
+10100,Fan noise constant on high load; thermal paste or fan swap request.,hardware
+10064,Excel crashes when opening macro-enabled files from SharePoint; event ID 1000 in log.,software
+10137,Admin rights request for developer machine; project code PROJ-8842.,access
+10056,Excel crashes when opening macro-enabled files from SharePoint; event ID 1000 in log.,software
+10040,Installer for the CAD plugin fails with error 2753; need silent deploy for lab machines.,software
+10076,Monitor flicker at 144Hz over DisplayPort; works at 60Hz only.,hardware
+10111,Elevated access to production logs for incident bridge tonight 18:00-22:00 UTC.,access
+10067,PDF viewer embedded in the browser freezes on large drawings; Chrome and Edge.,software
+10132,New hire not in correct AD groups; missing license for Visio.,access
+10093,Monitor flicker at 144Hz over DisplayPort; works at 60Hz only.,hardware
+10017,Remote desktop to the jump host times out; firewall team says policy unchanged.,network
+10117,SSO loop between Okta and the vendor portal; clears in private window only.,access
+10015,Latency to the file share from North is unusable after 3pm; traceroute stops at the core switch.,network
+10106,Service account for the nightly ETL job denied; Kerberos delegation question.,access
+10071,Fan noise constant on high load; thermal paste or fan swap request.,hardware
+10006,Site-to-site tunnel to the warehouse shows as up but no routes advertised.,network
+10059,Installer for the CAD plugin fails with error 2753; need silent deploy for lab machines.,software
+10066,Internal CRM web app throws 500 after submitting the quote; happens for EU region only.,software
+10110,SSO loop between Okta and the vendor portal; clears in private window only.,access
+10022,Remote desktop to the jump host times out; firewall team says policy unchanged.,network
+10028,New office subnet cannot resolve internal names; need DHCP option 15 fixed.,network
+10139,Certificate for internal Git expired; CI jobs failing clone step.,access
+10013,Remote desktop to the jump host times out; firewall team says policy unchanged.,network
+10119,SSO loop between Okta and the vendor portal; clears in private window only.,access
+10096,Dock Ethernet link flaps; tried different cable and port.,hardware
+10000,Latency to the file share from North is unusable after 3pm; traceroute stops at the core switch.,network
+10088,Monitor flicker at 144Hz over DisplayPort; works at 60Hz only.,hardware
+10083,Spilled liquid near trackpad; need assessment and possible top case.,hardware
+10126,Elevated access to production logs for incident bridge tonight 18:00-22:00 UTC.,access
+10123,Admin rights request for developer machine; project code PROJ-8842.,access
+10051,Slack desktop high CPU when switching workspaces; happens after hibernate.,software
+10063,Antivirus quarantined a false positive on the build agent; pipeline blocked.,software
+10049,SAP GUI transaction VA01 locks the session when entering certain material numbers.,software
+10089,Docking station USB ports intermittently disconnect monitors; firmware already updated.,hardware
+10091,Fan noise constant on high load; thermal paste or fan swap request.,hardware
+10024,VPN drops every few minutes on the guest SSID in building South; need stable tunnel for SAP.,network
+10073,Keyboard repeat key on HQ-3 loaner; need replacement before client visit.,hardware
+10080,Dock Ethernet link flaps; tried different cable and port.,hardware
+10113,Need read access to the finance share; manager approved in ticket system.,access
+10053,SAP GUI transaction VA01 locks the session when entering certain material numbers.,software
+10058,Antivirus quarantined a false positive on the build agent; pipeline blocked.,software
+10009,Wi-Fi keeps asking for credentials on macOS 14; certificate warning on the corporate portal.,network
+10098,Dock Ethernet link flaps; tried different cable and port.,hardware
+10108,New hire not in correct AD groups; missing license for Visio.,access
+10078,Laptop battery drains from 100% to 30% in under an hour; serial 599948.,hardware
+10138,MFA push not arriving; switched networks; need backup codes reset.,access
+10031,Intermittent packet loss on wired dock; only on VLAN 40; others on same floor are fine.,network
+10005,VPN drops every few minutes on the guest SSID in building Lab-2; need stable tunnel for SAP.,network
+10003,Remote desktop to the jump host times out; firewall team says policy unchanged.,network
+10018,Intermittent packet loss on wired dock; only on VLAN 40; others on same floor are fine.,network
+10050,Slack desktop high CPU when switching workspaces; happens after hibernate.,software
+10057,Excel crashes when opening macro-enabled files from SharePoint; event ID 1000 in log.,software
+10079,Dock Ethernet link flaps; tried different cable and port.,hardware
+10060,Teams screen share shows black rectangle on Ubuntu 22.04; GPU driver is latest from vendor portal.,software
+10023,Site-to-site tunnel to the warehouse shows as up but no routes advertised.,network
+10085,Spilled liquid near trackpad; need assessment and possible top case.,hardware
+10131,Service account for the nightly ETL job denied; Kerberos delegation question.,access
+10072,Laptop lid sensor thinks closed when open; external display goes dark.,hardware
+10021,Site-to-site tunnel to the warehouse shows as up but no routes advertised.,network
+10043,Teams screen share shows black rectangle on Ubuntu 22.04; GPU driver is latest from vendor portal.,software
+10121,Elevated access to production logs for incident bridge tonight 18:00-22:00 UTC.,access
+10130,Service account for the nightly ETL job denied; Kerberos delegation question.,access
+10054,"Outlook search returns nothing after last update; online mode, cache rebuild did not help.",software
